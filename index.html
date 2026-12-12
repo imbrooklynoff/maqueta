@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<meta name="description" content="Black Hole Records — estudio de grabación. Grabación, mezcla, mastering y producción musical." />
+<link rel="icon" href="data:," />
+<title>Black Hole Records — Estudio de grabación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="inicio">
+  <div class="hero-bg">
+    <!-- Clase 9 dic: video de fondo con reproducción automática, sin audio y en bucle.
+         En Adobe XD equivale a Archivo > Importar + activar la reproducción en Prototipo. -->
+    <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="images/estudio-original.jpg" aria-hidden="true">
+      <source src="videos/fondo.mp4" type="video/mp4">
+    </video>
+    <img class="hero-fallback" src="images/estudio-original.jpg" alt="" fetchpriority="high">
+  </div>
+  <div class="hero-shade"></div>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="topbar-brand" href="#inicio">BLACK <span>HOLE</span> RECORDS</a>
+      <!-- Clase 9 dic: botones agrupados y recorrido completo del prototipo -->
+      <nav class="topbar-nav" aria-label="Recorrido principal">
+        <a href="#inicio" data-nav>Inicio</a>
+        <a href="#productos" data-nav>Productos</a>
+        <a href="#servicios" data-nav>Servicios</a>
+        <a href="#contactos" data-nav>Contactos</a>
+      </nav>
+      <a class="topbar-cta" href="#contactos">Reservar</a>
+    </div>
+  </div>
+  <div class="wrap hero-inner">
+    <span class="hero-tag"><span class="dot"></span> Nuevo estudio de grabación · Próximamente</span>
+    <h1>BLACK <span class="hole">HOLE</span><br>RECORDS</h1>
+    <p class="hero-sub">Un nuevo estudio de grabación diseñado para capturar tu sonido con calidad profesional. <strong>Grabación, mezcla y mastering</strong> en un espacio íntimo, cálido y pensado para crear sin prisas.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#contactos">Reservar una sesión</a>
+      <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+    </div>
+
+    <div class="wave-box">
+      <button class="wave-btn" id="waveToggle" aria-label="Reproducir visualización de onda de audio" aria-pressed="false">
+        <svg id="waveIconPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="waveIconPause" viewBox="0 0 24 24" aria-hidden="true" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+      </button>
+      <div class="wave-meta">
+        <div class="wave-title">black_hole_demo.wav</div>
+        <div class="wave-sub">24-bit · 96 kHz · vista de onda</div>
+      </div>
+      <canvas id="wave" width="420" height="52" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="video-control">
+      <span class="video-dot" aria-hidden="true"></span>
+      <span>Video de fondo · automático · sin audio</span>
+      <button type="button" id="videoToggle" aria-pressed="true">Pausar</button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marqueeTrack">
+    <span>GRABACIÓN <b>✦</b> MEZCLA <b>✦</b> MASTERING <b>✦</b> PRODUCCIÓN <b>✦</b> VOCES <b>✦</b> PODCAST <b>✦</b>&nbsp;</span>
+    <span>GRABACIÓN <b>✦</b> MEZCLA <b>✦</b> MASTERING <b>✦</b> PRODUCCIÓN <b>✦</b> VOCES <b>✦</b> PODCAST <b>✦</b>&nbsp;</span>
+  </div>
+</div>
+
+
+<!-- ============ PRODUCTOS (clase 9 dic: crear la página que falta) ============ -->
+<section class="products" id="productos">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Productos</span>
+      <h2>Elige tu punto de partida</h2>
+      <p>Tres formas de entrar al estudio y salir con tu sonido. Elige el punto de partida que más se parece a tu proyecto.</p>
+    </div>
+    <nav class="product-submenu" aria-label="Submenú de productos">
+      <a href="#producto-1">Producto 1</a>
+      <a href="#producto-2">Producto 2</a>
+      <a href="#producto-3">Producto 3</a>
+    </nav>
+    <div class="product-grid">
+      <article class="product-card" id="producto-1">
+        <figure class="product-media media-laptop">
+          <img src="images/estudio-original.jpg" alt="Laptop con una sesión de grabación y audífonos en Black Hole Records" loading="lazy">
+        </figure>
+        <div class="product-body">
+          <span class="product-label">Producto 1</span>
+          <h3>Sesión de grabación</h3>
+          <p class="product-benefit">Tu voz o tu instrumento, capturados con calma y calidad profesional.</p>
+          <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+          <div class="product-meta"><span>Desde $350 MXN / hora</span><span>Producto 1</span></div>
+          <a class="btn btn-primary product-btn" href="#contactos">Reservar este producto</a>
+        </div>
+      </article>
+      <article class="product-card" id="producto-2">
+        <figure class="product-media media-mixer">
+          <img src="images/estudio-original.jpg" alt="Mezcladora del estudio con luz naranja" loading="lazy">
+        </figure>
+        <div class="product-body">
+          <span class="product-label">Producto 2</span>
+          <h3>Mezcla y mastering</h3>
+          <p class="product-benefit">El acabado final para que tu tema suene grande en cualquier bocina.</p>
+          <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+          <div class="product-meta"><span>Desde $500 MXN / canción</span><span>Producto 2</span></div>
+          <a class="btn btn-primary product-btn" href="#servicios">Ver servicios</a>
+        </div>
+      </article>
+      <article class="product-card" id="producto-3">
+        <figure class="product-media media-poster">
+          <img src="images/studio.jpg" alt="Póster de Black Hole Records con el estudio iluminado en naranja" loading="lazy">
+        </figure>
+        <div class="product-body">
+          <span class="product-label">Producto 3</span>
+          <h3>Producción completa</h3>
+          <p class="product-benefit">De la idea suelta a la canción terminada, construida contigo.</p>
+          <p class="lorem">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum.</p>
+          <div class="product-meta"><span>Desde $1,500 MXN / tema</span><span>Producto 3</span></div>
+          <a class="btn btn-primary product-btn" href="#tarifas">Calcular mi sesión</a>
+        </div>
+      </article>
+    </div>
+    <a class="back-home" href="#inicio">↑ Regresar a Inicio</a>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Servicios</span>
+      <h2>Todo lo que tu canción necesita</h2>
+      <p>Desde la primera toma hasta el máster final listo para plataformas. Elige un servicio o arma tu sesión completa.</p>
+    </div>
+    <div class="svc-list">
+      <article class="svc">
+        <span class="svc-num">/ 01</span>
+        <div>
+          <h3>Grabación</h3>
+          <p>Voces e instrumentos con micrófono de condensador, cadena limpia y un ingeniero que te ayuda a sacar tu mejor toma.</p>
+        </div>
+        <div class="svc-price">$350 MXN<small>por hora</small></div>
+      </article>
+      <article class="svc">
+        <span class="svc-num">/ 02</span>
+        <div>
+          <h3>Mezcla</h3>
+          <p>Balance, ecualización, compresión y espacio. Tu tema suena grande en audífonos, bocinas y el coche.</p>
+        </div>
+        <div class="svc-price">$900 MXN<small>por canción</small></div>
+      </article>
+      <article class="svc">
+        <span class="svc-num">/ 03</span>
+        <div>
+          <h3>Mastering</h3>
+          <p>El toque final: volumen, claridad y pegada con los niveles que piden Spotify, Apple Music y YouTube.</p>
+        </div>
+        <div class="svc-price">$500 MXN<small>por canción</small></div>
+      </article>
+      <article class="svc">
+        <span class="svc-num">/ 04</span>
+        <div>
+          <h3>Producción musical</h3>
+          <p>¿Solo tienes la idea y la melodía? Construimos el arreglo contigo: beats, guitarras, armonías y estructura.</p>
+        </div>
+        <div class="svc-price">$1,500 MXN<small>desde · por tema</small></div>
+      </article>
+      <article class="svc">
+        <span class="svc-num">/ 05</span>
+        <div>
+          <h3>Podcast y locución</h3>
+          <p>Grabación de voz nítida para podcast, audiolibros y locución, con edición y limpieza de ruido incluida.</p>
+        </div>
+        <div class="svc-price">$300 MXN<small>por hora</small></div>
+      </article>
+    </div>
+    <a class="back-home" href="#inicio">↑ Regresar a Inicio</a>
+  </div>
+</section>
+
+<!-- ============ ESTUDIO ============ -->
+<section class="studio" id="estudio">
+  <div class="wrap">
+    <div class="studio-grid">
+      <figure class="studio-photo">
+        <img src="images/studio.jpg" alt="Póster de Black Hole Records: el estudio con luz naranja — laptop con el DAW abierto, audífonos, micrófono, guitarra y mezcladora — con el texto «Un nuevo estudio de grabación diseñado para capturar tu sonido con calidad profesional · Próximamente»" loading="lazy">
+        <figcaption>EL PÓSTER · BLACK HOLE RECORDS — PRÓXIMAMENTE</figcaption>
+      </figure>
+      <div class="studio-copy">
+        <span class="sec-kicker">El estudio</span>
+        <h2>Un cuarto pequeño con un sonido enorme</h2>
+        <p>Black Hole Records nace como un estudio casero-profesional: el ambiente relajado de un cuarto de ensayo con la disciplina de una sesión real. Luz cálida, café, y todo listo para que solo te preocupes por tocar.</p>
+        <p>Trabajamos en digital a alta resolución y te entregamos tus archivos organizados: sesión, mezclas, máster y stems si los necesitas.</p>
+        <div class="stats">
+          <div class="stat"><b>96 kHz</b><span>Grabación en alta resolución</span></div>
+          <div class="stat"><b>24-bit</b><span>Calidad de audio profesional</span></div>
+          <div class="stat"><b>48 h</b><span>Entrega típica de un máster</span></div>
+        </div>
+        <div class="gear">
+          <h3>Equipo en la sala</h3>
+          <ul>
+            <li>Micrófono de condensador con filtro antipop</li>
+            <li>Mezcladora e interfaz multicanal</li>
+            <li>Audífonos de monitoreo cerrados</li>
+            <li>Guitarra eléctrica de la casa</li>
+            <li>DAW con plugins de mezcla y mastering</li>
+            <li>Controlador MIDI y superficie de control</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESO ============ -->
+<section id="proceso">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Proceso</span>
+      <h2>Así trabajamos tu sesión</h2>
+      <p>Cuatro pasos claros, sin tecnicismos innecesarios.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Cuéntanos tu idea</h3><p>Nos compartes referencias, letra o una nota de voz con la melodía. Definimos el plan y el tiempo de estudio.</p></div>
+      <div class="step"><span class="n">2</span><h3>Grabamos</h3><p>Calentamos, ajustamos niveles y grabamos las tomas que hagan falta hasta que suene a ti.</p></div>
+      <div class="step"><span class="n">3</span><h3>Mezclamos juntos</h3><p>Escuchas la mezcla, pides cambios y ajustamos hasta que la canción diga lo que quieres decir.</p></div>
+      <div class="step"><span class="n">4</span><h3>Master y entrega</h3><p>Recibes tu máster listo para subir a plataformas, más los archivos de tu sesión bien ordenados.</p></div>
+    </div>
+    <a class="back-home" href="#inicio">↑ Regresar a Inicio</a>
+  </div>
+</section>
+
+<!-- ============ TARIFAS / CALCULADORA ============ -->
+<section class="calc-sec" id="tarifas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Tarifas</span>
+      <h2>Calcula tu sesión</h2>
+      <p>Mueve las opciones y mira el estimado al momento. Son precios de referencia de este proyecto piloto: ajústalos a tu estudio real cuando lo lances.</p>
+    </div>
+    <div class="calc-grid">
+      <div>
+        <div class="field">
+          <label for="calcService">Tipo de servicio</label>
+          <select id="calcService">
+            <option value="grabacion">Grabación — $350 MXN / hora</option>
+            <option value="mezcla">Mezcla — $900 MXN / canción</option>
+            <option value="mastering">Mastering — $500 MXN / canción</option>
+            <option value="produccion">Producción completa — $1,500 MXN / tema</option>
+            <option value="podcast">Podcast / locución — $300 MXN / hora</option>
+          </select>
+        </div>
+        <div class="field" id="hoursField">
+          <label for="calcQty"><span id="qtyLabel">Horas de estudio</span>: <output id="qtyOut" for="calcQty">3</output></label>
+          <input type="range" id="calcQty" min="1" max="12" step="1" value="3">
+          <div class="range-marks"><span>1</span><span>6</span><span>12</span></div>
+        </div>
+        <div class="field">
+          <label for="calcExtra">Extras</label>
+          <select id="calcExtra">
+            <option value="0">Sin extras</option>
+            <option value="250">Músico de sesión invitado (+$250 MXN)</option>
+            <option value="200">Entrega urgente en 24 h (+$200 MXN)</option>
+            <option value="450">Músico invitado + entrega urgente (+$450 MXN)</option>
+          </select>
+        </div>
+      </div>
+      <aside class="calc-result" aria-live="polite">
+        <span class="lbl">Estimado de tu sesión</span>
+        <div class="calc-total" id="calcTotal">$1,050</div>
+        <p class="calc-detail" id="calcDetail">Grabación · 3 horas</p>
+        <p class="calc-note">El precio final se confirma al reservar, según lo que tu proyecto necesite. Sin sorpresas: todo queda por escrito antes de grabar.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="preguntas">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Preguntas frecuentes</span>
+      <h2>Antes de tu primera sesión</h2>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Necesito experiencia previa para grabar?<span class="chev" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Para nada. Muchas sesiones son la primera vez de alguien en un estudio. Te guiamos en todo: cómo cantar frente al micrófono, cuántas tomas hacer y cómo escuchar la mezcla.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Puedo llevar mi propio instrumento?<span class="chev" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Sí, es lo ideal: tu instrumento es parte de tu sonido. Y si lo necesitas, en la sala hay una guitarra eléctrica de la casa y controlador MIDI.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿En qué formato recibo mi canción?<span class="chev" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Recibes el máster en WAV (alta calidad) y MP3, listo para plataformas de streaming. Si lo pides, también te entregamos los stems y el proyecto de la sesión.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Cuánto dura una sesión típica?<span class="chev" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Para grabar una canción con calma recomendamos de 2 a 4 horas. La mezcla y el mastering se trabajan después, y te avisamos en cada avance.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">¿Cómo reservo y pago?<span class="chev" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>Llena el formulario de reserva de abajo y genera tu resumen. Con ese resumen nos contactas para confirmar fecha y anticipo del 30% para apartar tu lugar.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVA ============ -->
+<section class="book" id="contactos"><span id="reservar" class="anchor-offset" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="book-grid">
+      <div class="book-copy">
+        <span class="sec-kicker">Contactos · Reserva</span>
+        <h2>Aparta tu lugar en el agujero negro</h2>
+        <p>Cuéntanos qué quieres grabar. Al enviar el formulario se genera un resumen con los datos de tu sesión para que lo copies y lo compartas con el estudio.</p>
+        <ul class="book-points">
+          <li>Respuesta para confirmar fecha y horario</li>
+          <li>Anticipo del 30% para apartar tu sesión</li>
+          <li>Puedes reagendar una vez sin costo</li>
+        </ul>
+      </div>
+      <form class="book-form" id="bookForm">
+        <div class="form-row">
+          <div class="field">
+            <label for="bkName">Tu nombre o nombre artístico</label>
+            <input type="text" id="bkName" name="nombre" placeholder="Ej. Luna Vega" required>
+          </div>
+          <div class="field">
+            <label for="bkService">Tipo de sesión</label>
+            <select id="bkService" name="servicio">
+              <option>Grabación</option>
+              <option>Mezcla</option>
+              <option>Mastering</option>
+              <option>Producción completa</option>
+              <option>Podcast / locución</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="bkDate">Fecha tentativa</label>
+            <input type="date" id="bkDate" name="fecha">
+          </div>
+          <div class="field">
+            <label for="bkHours">Horas estimadas</label>
+            <select id="bkHours" name="horas">
+              <option>1–2 horas</option>
+              <option selected>3–4 horas</option>
+              <option>5–6 horas</option>
+              <option>Día completo</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="bkMsg">Cuéntanos tu proyecto</label>
+          <textarea id="bkMsg" name="mensaje" placeholder="Ej. Quiero grabar una balada con voz y guitarra, tengo la letra y una referencia…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%">Generar resumen de reserva</button>
+        <div class="summary" id="bkSummary" aria-live="polite"></div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:12px">
+          <button type="button" class="btn btn-ghost" id="bkCopy" style="display:none">Copiar resumen</button>
+        </div>
+        <p class="copy-ok" id="bkOk" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DETRÁS DE LA PÁGINA (para la clase) ============ -->
+<section class="code-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Para tu clase de desarrollo web</span>
+      <h2>Cómo está hecha esta página</h2>
+      <p>La clase del 9 de diciembre fue de maquetación y prototipo en Adobe XD. Esta versión continúa el proyecto anterior y traduce ese recorrido a archivos web separados:</p>
+    </div>
+    <div class="code-grid">
+      <div class="code-cell">
+        <span class="tag tag-html">HTML</span>
+        <p>La estructura y el recorrido: <strong>Inicio → Productos → Servicios → Contactos</strong>, con botones agrupados, regreso a Inicio y el video de fondo en la portada.</p>
+      </div>
+      <div class="code-cell">
+        <span class="tag tag-css">CSS</span>
+        <p>El diseño: paleta naranja y negra, tarjetas de producto con esquinas redondeadas e imágenes recortadas dentro del contenedor, equivalente web de la máscara de forma.</p>
+      </div>
+      <div class="code-cell">
+        <span class="tag tag-js">JavaScript</span>
+        <p>La interacción: reproducir o pausar el video de fondo, marcar la sección activa del menú, la onda animada, la calculadora, las preguntas y el resumen de reserva.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span class="brand">BLACK <span>HOLE</span> RECORDS</span>
+    <nav class="foot-nav" aria-label="Recorrido del pie de página">
+      <a href="#inicio">Inicio</a><a href="#productos">Productos</a><a href="#servicios">Servicios</a><a href="#estudio">El estudio</a><a href="#proceso">Proceso</a><a href="#tarifas">Tarifas</a><a href="#preguntas">Preguntas</a><a href="#contactos">Contactos</a>
+    </nav>
+    <p>Estudio de grabación · Proyecto piloto actualizado con la clase de prototipo y video de fondo del 9 de diciembre de 2026.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
